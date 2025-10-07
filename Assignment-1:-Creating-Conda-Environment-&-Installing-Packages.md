@@ -1,16 +1,14 @@
 # Creating a New Conda Environment & Installing Packages
 
-[Conda](https://docs.conda.io/en/latest/) is a package installer & manager that we can use to create controlled and reproducible software environments for bioinformatics tools.
+[Conda](https://docs.conda.io/en/latest/) is a package installer & manager that we can use to create controlled and reproducible software environments for bioinformatics tools. It is accessible as a module on the Indiana University [Quartz](https://kb.iu.edu/d/qrtz) and [Big Red 200](https://kb.iu.edu/d/brcc) and High Performance Computing clusters.
 
-[Miniconda](https://docs.anaconda.com/miniconda/) is a minimal distribution of Conda accessible as a module on the Indiana University [Big Red 200](https://kb.iu.edu/d/brcc) and [Quartz](https://kb.iu.edu/d/qrtz) High Performance Computing clusters.
-
-The following is a summary of creating a Miniconda environment and installing three packages you will need for Assignment 1:
+The following is a summary of creating a Conda environment and installing three packages you will need for Assignment 1:
 - [sra-tools](https://anaconda.org/bioconda/sra-tools)
 - [velvet](https://anaconda.org/bioconda/velvet)
 - [oases](https://anaconda.org/bioconda/oases)
 
 ## Creating a Conda Environment
-Once logged onto Big Red 200 or Quartz, load the miniconda module
+Once logged onto Big Red 200 or Quartz, load the conda module
 
 `module load conda`
 
